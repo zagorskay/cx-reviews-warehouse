@@ -21,8 +21,8 @@
 
 ## Как запустить
 1. Клонировать репозиторий:
-   git clone https://github.com/ваш-логин/имя-репо.git
-   cd имя-репо
+   git clone https://github.com/zagorskay/cx-reviews-warehouse.git
+   cd cx-reviews-warehouse
 2. Установить зависимости:
    pip install -r requirements.txt
 3. Создать базу и выполнить скрипты из папки sql/ по порядку (01–04), затем скопировать .env.example в .env и вписать параметры подключения.
