@@ -20,11 +20,22 @@
 * pip
 
 ## Как запустить
+
 1. Клонировать репозиторий:
-   git clone https://github.com/zagorskay/cx-reviews-warehouse.git
-   cd cx-reviews-warehouse
+```
+git clone https://github.com/zagorskay/cx-reviews-warehouse.git
+cd cx-reviews-warehouse
+```
 2. Установить зависимости:
-   pip install -r requirements.txt
-3. Создать базу и выполнить скрипты из папки sql/ по порядку (01–04), затем скопировать .env.example в .env и вписать параметры подключения.
-4. Загрузить отзывы:  python -m src.etl.run data/raw/reviews_all.csv
-5. Запустить дашборд:  streamlit run app/dashboard.py
+```
+pip install -r requirements.txt
+```
+3. Создать базу данных PostgreSQL и выполнить скрипты из папки `sql/` по порядку (01–04). Затем скопировать `.env.example` в `.env` и вписать параметры подключения и пароли ролей.
+4. Загрузить отзывы:
+```
+python -m src.etl.run data/raw/reviews_all.csv
+```
+5. Запустить дашборд:
+```
+streamlit run app/dashboard.py
+```
